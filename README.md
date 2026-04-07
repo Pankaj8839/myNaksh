@@ -19,6 +19,8 @@ npm install
 
 # 2. Start the Expo development server
 npx expo start
+
+# 3. In the terminal, press 'a' to open on Android
 ```
 
 Then scan the QR code with:
